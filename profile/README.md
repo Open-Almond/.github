@@ -1,6 +1,6 @@
 # Open Almond
 
-Open Almond is an open market for AI inference. Model and compute providers list the capacity they can serve and set their own prices; buyers reach that supply through one OpenAI-compatible API.
+The spot market and programmable trading layer for AI inference.
 
 ## Links
 
